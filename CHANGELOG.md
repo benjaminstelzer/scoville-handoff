@@ -28,7 +28,7 @@ The size checker gives a complete file its final name by rename on Windows. Code
 
 ## 2026-11-21 - A report on other work comes before the handoff
 
-When the same request also asks for work, the reply reports that work first and then gives the checked fenced prompt; a size check covers the complete reply, and a published file holds the prompt alone. Before, "return exactly the fenced artifact" made one model leave the work report out.
+When the same request also asks for work, the reply reports that work first and then gives the checked fenced prompt. A size check covers the complete reply, and a published file holds the prompt alone. Before, "return exactly the fenced artifact" made one model leave the work report out.
 
 In this test, two models each wrote four handoffs: half-finished work with a failing test, finished work with a decision left to me, work inside a planning profile, and a constraint with a rejected approach and an unverified assumption. All eight handoffs followed the template and matched the workspace. With the new wording both models reported their work before the prompt, in one run each. The size check of the complete reply is not tested with a model.
 
