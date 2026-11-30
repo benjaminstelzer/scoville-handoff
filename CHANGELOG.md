@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-11-30 - Shorter description and clearer texts
+
+The description is shorter, because Codex shows a model only about its first 246 characters. Some sentences in the README and in recent entries are clearer.
+
 ## 2026-11-30 - Clear Prose in the list of Scoville Skills
 
 The list of the other Scoville Skills now names Clear Prose, the new Skill for German and English prose.
@@ -16,17 +20,17 @@ I rewrote the README. It now says what the Skill does, how to call it, what it n
 
 The sentence on handing off a stopped Scoville Workflow now ships only in the Codex suite, the one edition that contains Workflow.
 
-The size checker names the process ID when a capture was interrupted and its cleanup is unconfirmed, as it did after a timeout. The delivery reference now says what that ID is for: resolve the state of that process before a rerun.
+The size checker names the process ID when a capture was interrupted and its cleanup is unconfirmed, as it already did after a timeout. The delivery reference now says what that ID is for: resolve the state of that process before a rerun.
 
 ## 2026-11-21 - The size checker works in a Windows sandbox
 
-The size checker gives a complete file its final name by rename on Windows. Codex's Windows sandbox refuses hard links in the project and in a temporary folder a helper creates, so saving a complete output as a file failed there. On Windows rename refuses an existing name, as the hard link does elsewhere. Checked inside that sandbox: the file is saved, and a second file under the same name is refused.
+The size checker gives a complete file its final name by rename on Windows. Codex's Windows sandbox refuses hard links in the project and in a temporary folder a helper creates, so saving a complete output as a file failed there. On Windows, a rename fails when the target name already exists, just as creating the hard link does elsewhere. I checked it inside that sandbox: the file is saved, and a second file under the same name is refused.
 
 ## 2026-11-21 - A report on other work comes before the handoff
 
 When the same request also asks for work, the reply reports that work first and then gives the checked fenced prompt; a size check covers the complete reply, and a published file holds the prompt alone. Before, "return exactly the fenced artifact" made one model leave the work report out.
 
-This was the first model test of the Skill: four handoffs with two models, half-finished work with a failing test, finished work with a decision left to me, work inside a planning profile, and a constraint with a rejected approach and an unverified assumption. All eight handoffs followed the template and matched the workspace. With the new wording both models reported their work before the prompt, in one run each. The size check of the complete reply is not tested with a model.
+In this test, two models each wrote four handoffs: half-finished work with a failing test, finished work with a decision left to me, work inside a planning profile, and a constraint with a rejected approach and an unverified assumption. All eight handoffs followed the template and matched the workspace. With the new wording both models reported their work before the prompt, in one run each. The size check of the complete reply is not tested with a model.
 
 ## 2026-11-20 - Python is required
 
@@ -34,7 +38,7 @@ The bundled text-size checker now always needs Python 3.11+. The manual no-Pytho
 
 ## 2026-11-20 - Clearer structure
 
-The section on reading is named for what it also guarantees: a transfer changes no task decision.
+The heading of the section on reading also names what the section guarantees: a transfer changes no decision about the task.
 
 ## 2026-11-19 - One wording per rule
 

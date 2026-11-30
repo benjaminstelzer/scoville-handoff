@@ -62,9 +62,9 @@ that is. This Skill works on its own. The other Scoville Skills are in the
 Handoff grew out of real transfers that lost blockers, decisions and the
 question of who owned the unfinished changes.
 
-On one transfer task with 16 check points, every run with Handoff met them
-all - `gpt-6.1-sol` in 4 of 4 runs, Claude Opus 5.5 in 3 of 3 - and no run
-without it did.
+On one transfer task with 16 check points, no run without Handoff met them all,
+and every run with it did - `gpt-6.1-sol` in 4 of 4 runs, Claude Opus 5.5 in 3
+of 3.
 
 The [full instructions](https://github.com/benjaminstelzer/scoville-handoff/blob/main/scoville-handoff/SKILL.md) are what the agent reads.
 Sources: Compact Handoff `v1.0.0`,
