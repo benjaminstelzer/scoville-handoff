@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-15 - Continuing in another chat
+
+The README explains what the next agent needs to check and why a handoff
+gives it no additional permissions.
+
 ## 2026-12-01 - README checked against Clear Prose
 
 How it works says plainly that asking for a summary does not start a handoff. The README and its development notes were checked against the rules of Scoville Clear Prose, and the sentences that made a reader go back were rewritten.

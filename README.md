@@ -1,25 +1,26 @@
 # Scoville Handoff
 
-Scoville Handoff turns the current task into one copy-ready continuation
-prompt: the goal, decisions, unfinished work, blockers and next action.
-Another session can pick up the work without asking you to explain it all again.
+When you need to move unfinished work to another chat, Scoville Handoff
+gives you a single prompt to paste there. It tells the next agent what
+you asked for, what you decided, where the work stopped and why.
 
-Scoville measures chili heat. Handoff keeps the useful context from being
-diluted between conversations. The next agent already has enough imagination.
+Scoville measures chili heat. If you leave out what made the task tricky,
+the next agent gets to find out the hard way.
 
 ## How it works
 
-- It starts when you ask for a handoff. Asking for a summary doesn't start it,
-  and neither does a full context window or the end of a session.
-- It uses what the conversation already established and reads only the
-  sources named there. Nothing new gets researched.
-- Writing the handoff leaves the task alone: no edits, builds or tests. The
-  prompt shows the state at the moment you asked.
-- Decisions, permissions and blockers carry over as they were. What nobody
-  knows is written as `unknown`, not guessed. Secrets become `[redacted]`.
-- The prompt ends with one to three next steps. The receiving agent checks
-  the current state before it acts and doesn't take the handoff as new
-  permission.
+Ask for a handoff when you want one. A request for a summary, a full
+context window or the end of a session won't trigger it.
+
+The agent uses the conversation and the sources already named in it.
+It doesn't do new research, edit files, run builds or start tests.
+You get the state of the work at the point when you asked.
+
+- The prompt preserves decisions, permissions and blockers.
+- It marks missing information as `unknown` and replaces secrets with
+  `[redacted]`.
+- It ends with one to three next steps. The next agent has to check the
+  current state before acting. The handoff grants no additional permissions.
 
 ## How to use
 
@@ -59,14 +60,15 @@ that is. This Skill works on its own. The other Scoville Skills are in the
 
 ## Background
 
-Handoff grew out of real transfers that lost blockers, decisions and the
-question of who owned the unfinished changes.
+A summary can tell you exactly what changed and still leave out the one
+thing you need to know before continuing. Who owns the unfinished edits?
+Is the next step waiting for a decision?
 
-On one transfer task with 16 checkpoints, no run without Handoff met them all,
-and every run with it did - `gpt-6.1-sol` in 4 of 4 runs, Claude Opus 5.5 in 3
-of 3.
+I tested one handoff task with 16 checkpoints. Without Handoff, no run met
+all 16. With it, `gpt-6.1-sol` met all 16 in four out of four runs and
+Claude Opus 5.5 in three out of three.
 
-The [full instructions](https://github.com/benjaminstelzer/scoville-handoff/blob/main/scoville-handoff/SKILL.md) are what the agent reads.
+Read the [instructions the agent follows](https://github.com/benjaminstelzer/scoville-handoff/blob/main/scoville-handoff/SKILL.md).
 Sources: its predecessor Compact Handoff `v1.0.0`,
 [Microsoft SkillOpt](https://github.com/microsoft/SkillOpt),
 [SkillReducer](https://arxiv.org/abs/2603.29919v2), the
