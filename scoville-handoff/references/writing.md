@@ -38,6 +38,10 @@ disagree, the user's preferences and authorized decisions still set the scope.
 Give the recipient what they need to understand, verify or continue: scope,
 results, distinct failures, blockers, limits and the next permitted action.
 
+- Share only the background the recipient needs and is authorized to see.
+  Leave out private details and internal deliberations they do not need.
+  If withheld information limits the next action, explain the limit without
+  revealing the information.
 - Report equivalent results and identical failures once, with what they
   affect. Keep different causes and different effects on acceptance apart.
 - Leave out routine chronology, raw logs, passing-check output, unchanged

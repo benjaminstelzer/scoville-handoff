@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-23 - Model recommendation
+
+The README now recommends Claude Opus 5.6 for this Skill.
+
 ## 2026-12-15 - Continuing in another chat
 
 The README explains what the next agent needs to check and why a handoff
